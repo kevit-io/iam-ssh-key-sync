@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.28.1
 	github.com/aws/aws-sdk-go-v2/credentials v1.17.42
 	github.com/aws/aws-sdk-go-v2/service/iam v1.37.3
-	github.com/kkyr/fig v0.4.0
+	github.com/kkyr/fig v0.5.0
 )
 
 require (
